@@ -1,0 +1,10 @@
+Welcome to the Elo League wiki!
+# Download
+
+## Latest Release 
+**0.2.0** [Release Notes](https://github.com/wakingrufus/elo-league-jfx/releases/tag/v0.2.0) ([Zip](https://s3-us-west-2.amazonaws.com/elo-league-jfx-release/v0.2.0.zip))([Deb](https://s3-us-west-2.amazonaws.com/elo-league-jfx-release/v0.2.0.deb))
+
+## Latest Unstable build
+[Download](https://s3-us-west-2.amazonaws.com/elo-league-jfx-release/latest.zip)
+
+## Old Releases
