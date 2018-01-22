@@ -2,12 +2,14 @@ Welcome to the Elo League wiki!
 # Download
 
 ## Latest Release 
-**0.5.2** [Release Notes](https://github.com/wakingrufus/elo-league-jfx/releases/tag/v0.5.2) ([Zip](https://s3-us-west-2.amazonaws.com/elo-league-jfx-release/v0.5.2.zip))([Deb](https://s3-us-west-2.amazonaws.com/elo-league-jfx-release/v0.5.2.deb))
+**0.6.0** [Release Notes](https://github.com/wakingrufus/elo-league-jfx/releases/tag/v0.6.0) ([Zip](https://s3-us-west-2.amazonaws.com/elo-league-jfx-release/v0.6.0.zip))([Deb](https://s3-us-west-2.amazonaws.com/elo-league-jfx-release/v0.6.0.deb))
 
 ## Latest Unstable build
 [Download](https://s3-us-west-2.amazonaws.com/elo-league-jfx-release/latest.zip)
 
 ## Old Releases
+**0.5.2** [Release Notes](https://github.com/wakingrufus/elo-league-jfx/releases/tag/v0.5.2) ([Zip](https://s3-us-west-2.amazonaws.com/elo-league-jfx-release/v0.5.2.zip))([Deb](https://s3-us-west-2.amazonaws.com/elo-league-jfx-release/v0.5.2.deb))
+
 **0.5.1** [Release Notes](https://github.com/wakingrufus/elo-league-jfx/releases/tag/v0.5.1) ([Zip](https://s3-us-west-2.amazonaws.com/elo-league-jfx-release/v0.5.1.zip))([Deb](https://s3-us-west-2.amazonaws.com/elo-league-jfx-release/v0.5.1.deb))
 
 **0.5.0** [Release Notes](https://github.com/wakingrufus/elo-league-jfx/releases/tag/v0.5.0) ([Zip](https://s3-us-west-2.amazonaws.com/elo-league-jfx-release/v0.5.0.zip))([Deb](https://s3-us-west-2.amazonaws.com/elo-league-jfx-release/v0.5.0.deb))
